@@ -34,9 +34,12 @@ activity_main.xml: Soubor s uživatelským rozhraním.
 
 ## Základní prvky uživatelského rozhraní (UI)
 
-//TextView (zobrazení textu)
+```
+<!-- Toto je komentář v XML -->
 
-```<TextView android:layout_width="wrap_content" 
+<!-- TextView -->
+
+<TextView android:layout_width="wrap_content" 
 android:layout_height="wrap_content" 
 android:text="Ahoj, světe!" 
 android:id="@+id/textView" />```
