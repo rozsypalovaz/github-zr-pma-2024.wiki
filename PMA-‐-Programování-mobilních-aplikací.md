@@ -39,7 +39,7 @@ activity_main.xml: Soubor s uživatelským rozhraním.
 ```xml <TextView android:layout_width="wrap_content" 
 android:layout_height="wrap_content" 
 android:text="Ahoj, světe!" 
-android:id="@+id/textView" />
+android:id="@+id/textView" />```
 
 
 ### Button 
