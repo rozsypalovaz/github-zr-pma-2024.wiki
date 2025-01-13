@@ -36,13 +36,13 @@ activity_main.xml: Soubor s uživatelským rozhraním.
 
 //TextView (zobrazení textu)
 
-<TextView android:layout_width="wrap_content" 
+```<TextView android:layout_width="wrap_content" 
 android:layout_height="wrap_content" 
 android:text="Ahoj, světe!" 
 android:id="@+id/textView" />```
 
 
-### Button 
+//Button 
 
 
 
