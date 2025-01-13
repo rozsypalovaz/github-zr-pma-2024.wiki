@@ -37,7 +37,7 @@ activity_main.xml: Soubor s uživatelským rozhraním.
 * TextView
 * Button
 
-`````
+`
 `<!-- Toto je komentář v XML -->`
 
 `<!-- TextView -->`
@@ -70,4 +70,6 @@ activity_main.xml: Soubor s uživatelským rozhraním.
 `android:layout_height="wrap_content" `
 `android:src="@drawable/ic_launcher_foreground" `
 `android:contentDescription="Logo aplikace" `
-`android:layout_gravity="center" /> ````
+`android:layout_gravity="center" /> `
+
+4125
