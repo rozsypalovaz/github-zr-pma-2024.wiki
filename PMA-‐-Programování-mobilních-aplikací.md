@@ -180,11 +180,37 @@ a zajišťují interakci s uživatelem
       }
 
 
+## API pomocí knihovny Retrofit
+
+= knihovna pro práci s HTTP požadavky a RESTful API. Umožňuje snadno připojit se k serveru, posílat a přijímat data ve formátu JSON nebo XML a poskytuje jednoduché API pro práci s daty
 
 
+## Práce s Fragmenty
+
+= modulární část uživatelského rozhraní (UI), která se může použít v různých aktivitách
+
+* mají vlastní životní cyklus, vlastní rozložení a mohou být přidávány nebo odebírány během běhu aplikace.
+
+### Postup: 
+* Vytvoření třídy Fragment
+* Vytvoření layout souboru
+* Přidání Fragmentu do Activity
+* Přidání FragmentContainerView
+* Přidání fragmentu pomocí FragmentManager
 
 
+## Shared Preferences
+= umožňují ukládat a načítat jednoduché páry klíč-hodnota pro uchování nastavení nebo uživatelských preferencí
 
+* Uložené údaje jsou uchovávány ve formě klíč-hodnota pomocí `SharedPreferences.Editor`
+
+Příkla uložení dat:
+
+* Získáme vstup od uživatele z EditText.
+* Použijeme SharedPreferences.Editor k uložení uživatelského jména pomocí putString a apply.
+* Načtení dat
+* Načteme uživatelské jméno ze SharedPreferences pomocí getString.
+* Zobrazíme načtené jméno v TextView
 
 
 
