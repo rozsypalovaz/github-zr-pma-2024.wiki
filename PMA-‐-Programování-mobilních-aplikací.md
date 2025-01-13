@@ -204,7 +204,7 @@ a zajišťují interakci s uživatelem
 
 * Uložené údaje jsou uchovávány ve formě klíč-hodnota pomocí `SharedPreferences.Editor`
 
-Příkla uložení dat:
+Příklad uložení dat:
 
 * Získáme vstup od uživatele z EditText.
 * Použijeme SharedPreferences.Editor k uložení uživatelského jména pomocí putString a apply.
