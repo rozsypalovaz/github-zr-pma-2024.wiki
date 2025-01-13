@@ -70,14 +70,6 @@ android:paddingBottom="16dp" />
 android:layout_height="wrap_content" 
 android:src="@drawable/ic_launcher_foreground" 
 android:contentDescription="Logo aplikace" 
-android:layout_gravity="center" />
-
-
-***
-
-
-
-
-
+android:layout_gravity="center" /> ```
 
 
