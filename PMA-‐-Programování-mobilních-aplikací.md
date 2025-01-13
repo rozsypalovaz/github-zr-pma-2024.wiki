@@ -48,7 +48,32 @@ android:text="Ahoj, světe!"
 android:id="@+id/textView" />```
 
 
-//Button 
+<!-- Button --> 
+<Button android:layout_width="wrap_content" 
+android:layout_height="wrap_content" 
+android:text="Button" 
+android:id="@+id/button" 
+android:layout_gravity="center" 
+android:paddingBottom="16dp" />
+
+
+<!-- EditText pro uživatelský vstup -->
+ 
+<EditText android:layout_width="match_parent" 
+android:layout_height="wrap_content" 
+android:hint="Zadejte své jméno" 
+android:id="@+id/editTextName" 
+android:paddingBottom="16dp" />
+
+<!-- ImageView zobrazuje obrázek --> 
+<ImageView android:layout_width="wrap_content"
+android:layout_height="wrap_content" 
+android:src="@drawable/ic_launcher_foreground" 
+android:contentDescription="Logo aplikace" 
+android:layout_gravity="center" />
+
+
+***
 
 
 
