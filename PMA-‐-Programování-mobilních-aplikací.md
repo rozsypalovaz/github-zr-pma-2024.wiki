@@ -73,3 +73,6 @@ android:contentDescription="Logo aplikace"
 android:layout_gravity="center" /> ```
 
 
+
+
+4145
