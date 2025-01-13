@@ -34,6 +34,9 @@ activity_main.xml: Soubor s uživatelským rozhraním.
 
 ## Základní prvky uživatelského rozhraní (UI)
 
+* TextView
+* Button
+
 ```
 <!-- Toto je komentář v XML -->
 
