@@ -215,3 +215,10 @@ Příklad uložení dat:
 
 ## Jetpack Compose v Kotlinu
 
+* nástroj pro tvorbu uživatelského rozhraní (UI) v Android aplikacích
+* **Kompozice **- funkce označené anotací @Composable definují části uživatelského rozhraní
+
+* `remember `- funkce v Jetpack Compose, která slouží k uchování hodnoty přes recompositions (tedy opakované vykreslování)
+* `mutableStateOf `je funkce, která vytváří stavovou proměnnou a zajišťuje, že změny této proměnné vedou k opakovanému vykreslení
+
+
