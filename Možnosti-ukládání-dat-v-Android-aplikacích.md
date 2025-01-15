@@ -144,8 +144,85 @@ Ukládání a synchronizace dat v reálném čase mezi klienty.
 
 Ukládání strukturovaných dat a provádění složitějších dotazů, jako například kontakty, zprávy nebo záznamy.
 
+### Základní kód
+
+      // Vytvoření SQLite databáze
+      public class MyDatabaseHelper extends SQLiteOpenHelper {
+          private static final String DATABASE_NAME = "mydatabase.db";
+          private static final int DATABASE_VERSION = 1;
+      
+          public MyDatabaseHelper(Context context) {
+              super(context, DATABASE_NAME, null, DATABASE_VERSION);
+          }
+
+          @Override
+          public void onCreate(SQLiteDatabase db) {
+              db.execSQL("CREATE TABLE mytable (id INTEGER PRIMARY KEY, name TEXT)");
+          }
+
+          @Override
+          public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
+              db.execSQL("DROP TABLE IF EXISTS mytable");
+              onCreate(db);
+          }
+      }
+      
+      // Vložení dat do SQLite databáze
+      MyDatabaseHelper dbHelper = new MyDatabaseHelper(this);
+      SQLiteDatabase db = dbHelper.getWritableDatabase();
+      ContentValues values = new ContentValues();
+      values.put("name", "Alice");
+      db.insert("mytable", null, values);
+
+      // Načtení dat ze SQLite databáze
+      Cursor cursor = db.query("mytable", new String[]{"id", "name"}, null, null, null, null, null);
+      if (cursor.moveToFirst()) {
+          String name = cursor.getString(cursor.getColumnIndex("name"));
+      }
+      cursor.close();
+
+
 ## Room Persistence Library
 Room poskytuje moderní abstrakční vrstvu nad SQLite, která zjednodušuje práci s databázemi. Používá se pro aplikace, které potřebují strukturované ukládání dat s minimálním rizikem chyb.
+
+      // Definice entity
+      @Entity(tableName = "mytable")
+      public class MyEntity {
+          @PrimaryKey(autoGenerate = true)
+          public int id;
+
+          @ColumnInfo(name = "name")
+          public String name;
+      }
+      
+      // Definice DAO
+      @Dao
+      public interface MyDao {
+          @Insert
+          void insert(MyEntity entity);
+
+          @Query("SELECT * FROM mytable")
+          List<MyEntity> getAll();
+      }
+
+      // Definice databáze
+      @Database(entities = {MyEntity.class}, version = 1)
+      public abstract class MyDatabase extends RoomDatabase {
+          public abstract MyDao myDao();
+      }
+
+      // Použití Room databáze
+      MyDatabase db = Room.databaseBuilder(getApplicationContext(), MyDatabase.class, "mydatabase").build();
+      MyDao myDao = db.myDao();
+      
+      // Vložení dat
+      MyEntity entity = new MyEntity();
+      entity.name = "Alice";
+      myDao.insert(entity);
+      
+      // Načtení dat
+      List<MyEntity> myEntities = myDao.getAll();
+
 
 
 
