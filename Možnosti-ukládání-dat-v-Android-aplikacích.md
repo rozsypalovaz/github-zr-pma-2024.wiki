@@ -10,7 +10,7 @@ Možnosti ukládání dat v Android aplikacích různé metody, které se liší
 ### Použití 
 SharedPreferences slouží k ukládání menšího množství jednoduchých dat, jako jsou uživatelské preference nebo nastavení aplikace, ve formátu klíč-hodnota. Nevýhodou tohoto řešení je, že není vhodné pro ukládání velkých objemů dat ani pro práci se složitějšími strukturovanými daty.
 
-### Ukázka kódu
+### Kód
 
       // Uložení dat do Shared Preferences
       SharedPreferences sharedPref = getSharedPreferences("MyPrefs", Context.MODE_PRIVATE);
@@ -35,7 +35,7 @@ Mezi nevýhody patří omezený prostor dostupný pro data a nevhodnost pro sdí
 ### Použití
 Ukládání citlivých dat a dat, která by neměla být dostupná jiným aplikacím.
 
-### Ukázka kódu
+### Kód
       // Uložení souboru do interního úložiště
       String filename = "myfile.txt";
       String fileContents = "Hello, World!";
@@ -63,7 +63,7 @@ Externí úložiště (SD karta, veřejné složky), umožňuje ukládání vět
 
 Ukládání velkých objemů dat, jako jsou média (fotografie, videa) a soubory, které by měly být přístupné i jiným aplikacím.
 
-### Ukázka kodu
+### Kód
       // Kontrola dostupnosti externího úložiště
       if (Environment.getExternalStorageState().equals(Environment.MEDIA_MOUNTED)) {
           File file = new File(getExternalFilesDir(null), "myfile.txt");
@@ -95,7 +95,7 @@ Ukládání dat na vzdáleném serveru, což umožňuje přístup k datům z rů
 
 Příklady: Google Drive, Dropbox, OneDrive
 
-### Ukázka kodu
+### Kód
 
       // Uložení souboru na Google Drive (vyžaduje nastavení Google Drive API)
       File fileMetadata = new File();
@@ -118,7 +118,7 @@ Příklady: Google Drive, Dropbox, OneDrive
 
 Ukládání a synchronizace dat v reálném čase mezi klienty.
 
-### Základní kód
+### Kód
       // Uložení dat do Firebase Realtime Database
       FirebaseDatabase database = FirebaseDatabase.getInstance();
       DatabaseReference myRef = database.getReference("message");
@@ -144,7 +144,7 @@ Ukládání a synchronizace dat v reálném čase mezi klienty.
 
 Ukládání strukturovaných dat a provádění složitějších dotazů, jako například kontakty, zprávy nebo záznamy.
 
-### Základní kód
+### Kód
 
       // Vytvoření SQLite databáze
       public class MyDatabaseHelper extends SQLiteOpenHelper {
@@ -183,7 +183,9 @@ Ukládání strukturovaných dat a provádění složitějších dotazů, jako n
 
 
 ## Room Persistence Library
-Room poskytuje moderní abstrakční vrstvu nad SQLite, která zjednodušuje práci s databázemi. Používá se pro aplikace, které potřebují strukturované ukládání dat s minimálním rizikem chyb.
+Room poskytuje abstrakční vrstvu nad SQLite, která zjednodušuje práci s databázemi. Používá se pro aplikace, které potřebují strukturované ukládání dat s minimálním rizikem chyb.
+
+### Kód
 
       // Definice entity
       @Entity(tableName = "mytable")
