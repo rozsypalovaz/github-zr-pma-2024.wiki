@@ -182,7 +182,7 @@ Vytvořte nový soubor DetailFragment.kt v adresáři src/main/java/com/example/
           }
       }
 
-### Layout DetailFragment.xml
+### Krok 7: Layout DetailFragment.xml
 Vytvořte layout soubor pro DetailFragment. Otevřete soubor res/layout/fragment_detail.xml a přidejte následující kód:
       <!-- fragment_detail.xml -->
       <?xml version="1.0" encoding="utf-8"?>
@@ -238,6 +238,77 @@ Vytvořte layout soubor pro DetailFragment. Otevřete soubor res/layout/fragment
 Přidejte obrázky filmů do složky res/drawable. Ujistěte se, že jsou správně pojmenovány, například sam_doma.png, sama_dom_2.png, tri_orisky_pro_popelku.png a pelisky.png.
 
 ### Krok 9: Úprava MainActivity pro předání údajů mezi fragmenty
+Otevřete soubor MainActivity.kt a zkontrolujte, zda je kód následující:
 
+      // MainActivity.kt
+      package com.example.adventnikalendarfilmu
 
+      import android.os.Bundle
+      import androidx.appcompat.app.AppCompatActivity
 
+      class MainActivity : AppCompatActivity() {
+
+          override fun onCreate(savedInstanceState: Bundle?) {
+              super.onCreate(savedInstanceState)
+              setContentView(R.layout.activity_main)
+
+              // Přidáme ListFragment, pokud ještě neexistuje
+              if (savedInstanceState == null) {
+                  val listFragment = ListFragment()
+                  supportFragmentManager.beginTransaction()
+                      .replace(R.id.fragment_container_list, listFragment)
+                      .commit()
+              }
+          }
+
+          // Voláno při výběru filmu
+          fun onBookSelected(title: String, author: String, genre: String, year: String, imageResId: Int) {
+              val detailFragment = DetailFragment()
+
+              val bundle = Bundle().apply {
+                  putString("title", title)
+                  putString("author", author)
+                  putString("genre", genre)
+                  putString("year", year)
+                  putInt("imageResId", imageResId)
+              }
+              detailFragment.arguments = bundle
+
+              supportFragmentManager.beginTransaction()
+                  .replace(R.id.fragment_container_detail, detailFragment)
+                  .commit()
+          }
+      }
+
+Krok 10: Vytvoření layoutu pro položky seznamu filmů
+Vytvořte nový XML soubor v adresáři res/layout s názvem book_item.xml a přidejte následující kód:
+      <!-- book_item.xml -->
+      <?xml version="1.0" encoding="utf-8"?>
+      <LinearLayout
+          xmlns:android="http://schemas.android.com/apk/res/android"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical"
+          android:padding="10dp"
+         android:background="@drawable/rounded_top_white">
+
+          <ImageView
+              android:id="@+id/bookImage"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:adjustViewBounds="true"
+              android:scaleType="fitCenter" />
+
+          <TextView
+              android:id="@+id/bookTitle"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:gravity="center"
+              android:textColor="@android:color/black"
+              android:textSize="18sp"
+              android:padding="5dp" />
+      </LinearLayout>
+
+### Funkcionalita: Testování a ladění
+* Spusťte aplikaci v Android Studiu a zkontrolujte, zda všechny prvky fungují správně.
+* Otestujte, zda seznam filmů zobrazuje správné položky a zda se detaily filmu zobrazují při kliknutí na jednotlivé filmy.
