@@ -253,5 +253,35 @@ Příklad celého kódu:
 
 
 
+# Pojmy ke zkoušce
+1. Layouty
+Layouty jsou XML soubory, které definují vzhled a uspořádání uživatelského rozhraní (UI) v Android aplikaci. Obsahují prvky jako tlačítka, textová pole, obrázky apod., uspořádané pomocí různých kontejnerů (např. LinearLayout, ConstraintLayout).
+
+2. Activity
+Activity je základní stavební kámen Android aplikace, který představuje jednu obrazovku s uživatelským rozhraním. Například hlavní menu aplikace může být jednou aktivitou, zatímco nastavení je jiná aktivita.
+
+3. Fragments
+Fragmenty jsou části uživatelského rozhraní a logiky, které lze vkládat do aktivit. Umožňují rozdělit UI na menší, znovupoužitelné komponenty, což usnadňuje práci s dynamickými rozhraními.
+
+4. Intent
+Intent je objekt, který slouží ke komunikaci mezi různými částmi aplikace (např. mezi aktivitami nebo službami). Může také spouštět externí akce, například otevřít webovou stránku nebo sdílet text.
+
+5. Toast
+Toast je jednoduché oznámení uživateli, které se krátce zobrazí na obrazovce. Používá se pro informování o krátkých akcích (např. "Data byla uložena").
+
+6. Snackbar
+Snackbar je pokročilejší verze Toastu. Je to oznámení, které se zobrazuje ve spodní části obrazovky a může obsahovat akci (např. "Zrušit").
+
+7. SharedPreferences
+SharedPreferences je způsob, jak ukládat jednoduchá data ve formě klíč-hodnota (např. nastavení uživatele, přihlašovací údaje). Data jsou uložena lokálně v souboru XML.
+
+8. Room knihovna pro práci s DB
+Room je knihovna Android Jetpack pro práci s relačními databázemi SQLite. Poskytuje jednoduché rozhraní (DAO) pro ukládání, načítání a aktualizaci dat a eliminuje potřebu ručně psát SQL dotazy.
+
+9. Kotlin coroutines
+Coroutines jsou nástroj v Kotlinu pro práci s asynchronním kódem. Umožňují spouštět dlouhotrvající úlohy (např. dotazy do databáze Room) na pozadí, aniž by blokovaly hlavní vlákno aplikace.
+
+10. Firebase a Firestore
+Firebase je platforma od Googlu nabízející nástroje pro vývoj aplikací (autentizace, analytika, notifikace). Firestore je jeho NoSQL databáze, která umožňuje ukládání a synchronizaci dat v reálném čase.
 
 
