@@ -6,6 +6,10 @@ Aplikace Adventní kalendář vánočních filmů umožňuje uživatelům proch�
 * Zobrazení seznamu filmů: Uživatelé mohou procházet seznam 24 vánočních filmů.
 * Detaily filmů: Každý film má detailní zobrazení s informacemi o názvu, žánru, roku vydání a přebalovém obrázku.
 
+## Vzhled aplikace
+![Snímek obrazovky 2025-01-16 165831](https://github.com/user-attachments/assets/a1579659-2b6e-4be3-b652-d60dfd965090)
+![Snímek obrazovky 2025-01-16 165912](https://github.com/user-attachments/assets/2f54b1c4-7e22-46bf-9f41-59314d21df5d)
+
 ## Postup při vytváření aplikace:
 
 ### Krok 1: Vytvoření souboru Book.kt
