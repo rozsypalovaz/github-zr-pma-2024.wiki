@@ -281,7 +281,7 @@ Room je knihovna Android Jetpack pro práci s relačními databázemi SQLite. Po
 9. Kotlin coroutines
 Coroutines jsou nástroj v Kotlinu pro práci s asynchronním kódem. Umožňují spouštět dlouhotrvající úlohy (např. dotazy do databáze Room) na pozadí, aniž by blokovaly hlavní vlákno aplikace.
 
-10. Firebase a Firestore
+10. Firebase a Firestore**
 Firebase je platforma od Googlu nabízející nástroje pro vývoj aplikací (autentizace, analytika, notifikace). Firestore je jeho NoSQL databáze, která umožňuje ukládání a synchronizaci dat v reálném čase.
 
 
